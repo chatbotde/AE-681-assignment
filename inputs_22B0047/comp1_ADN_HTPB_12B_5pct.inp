@@ -1,0 +1,10 @@
+problem case=comp1_ADN_HTPB_12B_5pct,
+    rocket equilibrium frozen nfz=2
+  p,bar=70.0,
+  supar=10,
+react
+  name=HTPB C 10.0 H 16.0 N 0 O 2.0 wt%=83.0 h,kj/mol=86.58168768 t,k=298.15
+  name=ADN C 0 H 4.0 N 2.0 O 4.0 wt%=5 h,kj/mol=-76.82192192000001 t,k=298.15
+  name=12B B 1.0 wt%=12 h,kj/mol=25.509178560000002 t,k=298.15
+output siunits
+end
