@@ -1,0 +1,7 @@
+problem    phi,eq.ratio=1,0.5,
+    rocket  equilibrium  tcest,k=3800
+  p,bar=5,
+react  
+  fuel=NH3 wt=100  t,k=300  
+  oxid=Air wt=100  t,k=1000  
+end

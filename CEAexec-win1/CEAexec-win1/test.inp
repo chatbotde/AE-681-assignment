@@ -1,0 +1,14 @@
+\
+! AE681 generated input
+problem rocket
+ title 'AE681_comp1_NC_NG_10GAP_5pct'
+ reac
+  oxid NG 5
+  fuel  NC 85.0
+  add   GAP 10
+ end
+ pcc 7000000
+ ae 10
+ outp trace
+end
+end

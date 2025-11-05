@@ -1,0 +1,11 @@
+H              
+H2             
+N              
+NH             
+NH2            
+NH3            
+N2             
+N2H2           
+N2H4           
+N3             
+N3H            

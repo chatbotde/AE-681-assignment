@@ -1,0 +1,10 @@
+problem case=comp1_NC_NG_10GAP_25pct,
+    rocket equilibrium frozen nfz=2
+  p,bar=70.0,
+  supar=10,
+react
+  name=NC C 600 H 755 N 245 O 990 wt%=65.0 h,kj/mol=-767.07522992 t,k=298.15
+  name=NG C 3 H 5 N 3 O 9 wt%=25 h,kj/mol=-380.057824 t,k=298.15
+  name=GAP C 3 H 7 N 1 O 3 wt%=10 h,kj/mol=441.6320784 t,k=298.15
+output siunits
+end

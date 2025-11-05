@@ -1,0 +1,8 @@
+problem case=test rocket equilibrium
+    p,bar=70
+    supar=10
+react
+    fuel=H2 wt=100 t,k=298
+    oxid=O2 wt=100 t,k=298
+output siunits
+end

@@ -1,0 +1,330 @@
+
+ *******************************************************************************
+
+         NASA-GLENN CHEMICAL EQUILIBRIUM PROGRAM CEA2, MAY 21, 2004
+                   BY  BONNIE MCBRIDE AND SANFORD GORDON
+      REFS: NASA RP-1311, PART I, 1994 AND NASA RP-1311, PART II, 1996
+
+ *******************************************************************************
+
+
+
+ problem case=comp3_NC_NG_10GAP_5RDX_15pct,
+     rocket equilibrium frozen nfz=2
+   p,bar=70.0,
+   supar=10,
+ react
+   name=NC C 600 H 755 N 245 O 990 wt%=70.0 h,kj/mol=-767.07522992 t,k=298.15
+   name=NG C 3 H 5 N 3 O 9 wt%=15 h,kj/mol=-380.057824 t,k=298.15
+   name=GAP C 3 H 7 N 1 O 3 wt%=10 h,kj/mol=441.6320784 t,k=298.15
+   name=RDX C 3 H 6 N 6 O 6 wt%=5 h,kj/mol=83.8 t,k=298.15
+ output siunits
+ end
+
+ OPTIONS: TP=F  HP=F  SP=F  TV=F  UV=F  SV=F  DETN=F  SHOCK=F  REFL=F  INCD=F
+ RKT=T  FROZ=T  EQL=T  IONS=F  SIUNIT=T  DEBUGF=F  SHKDBG=F  DETDBG=F  TRNSPT=F
+
+ TRACE= 0.00E+00  S/R= 0.000000E+00  H/R= 0.000000E+00  U/R= 0.000000E+00
+
+ Pc,BAR =    70.000000
+
+ Pc/P =
+
+ SUBSONIC AREA RATIOS =
+
+ SUPERSONIC AREA RATIOS =    10.0000
+
+ NFZ=  2  Mdot/Ac= 0.000000E+00  Ac/At= 0.000000E+00
+
+    REACTANT          WT.FRAC   (ENERGY/R),K   TEMP,K  DENSITY
+        EXPLODED FORMULA
+ N: NC               0.700000  -0.922574E+05   298.15  0.0000
+          C ********  H ********  N ********  O ********
+ N: NG               0.150000  -0.457102E+05   298.15  0.0000
+          C  3.00000  H  5.00000  N  3.00000  O  9.00000
+ N: GAP              0.100000   0.531158E+05   298.15  0.0000
+          C  3.00000  H  7.00000  N  1.00000  O  3.00000
+ N: RDX              0.050000   0.100788E+05   298.15  0.0000
+          C  3.00000  H  6.00000  N  6.00000  O  6.00000
+
+  SPECIES BEING CONSIDERED IN THIS SYSTEM
+ (CONDENSED PHASE MAY HAVE NAME LISTED SEVERAL TIMES)
+  LAST thermo.inp UPDATE:    9/09/04
+
+  g 7/97  *C               tpis79  *CH              g 4/02  CH2            
+  g 4/02  CH3              g11/00  CH2OH            g 7/00  CH3O           
+  g 8/99  CH4              g 7/00  CH3OH            srd 01  CH3OOH         
+  g 8/99  *CN              g12/99  CNN              tpis79  *CO            
+  g 9/99  *CO2             tpis91  COOH             tpis91  *C2            
+  g 6/01  C2H              g 1/91  C2H2,acetylene   g 5/01  C2H2,vinylidene
+  g 4/02  CH2CO,ketene     g 3/02  O(CH)2O          srd 01  HO(CO)2OH      
+  g 7/01  C2H3,vinyl       g 9/00  CH3CN            g 6/96  CH3CO,acetyl   
+  g 1/00  C2H4             g 8/88  C2H4O,ethylen-o  g 8/88  CH3CHO,ethanal 
+  g 6/00  CH3COOH          srd 01  OHCH2COOH        g 7/00  C2H5           
+  g 7/00  C2H6             g 8/88  CH3N2CH3         g 8/88  C2H5OH         
+  g 7/00  CH3OCH3          srd 01  CH3O2CH3         g 7/00  CCN            
+  tpis91  CNC              srd 01  OCCN             tpis79  C2N2           
+  g 8/00  C2O              tpis79  *C3              n 4/98  C3H3,1-propynl 
+  n 4/98  C3H3,2-propynl   g 2/00  C3H4,allene      g 1/00  C3H4,propyne   
+  g 5/90  C3H4,cyclo-      g 3/01  C3H5,allyl       g 2/00  C3H6,propylene 
+  g 1/00  C3H6,cyclo-      g 6/01  C3H6O,propylox   g 6/97  C3H6O,acetone  
+  g 1/02  C3H6O,propanal   g 7/01  C3H7,n-propyl    g 9/85  C3H7,i-propyl  
+  g 2/00  C3H8             g 2/00  C3H8O,1propanol  g 2/00  C3H8O,2propanol
+  srd 01  CNCOCN           g 7/88  C3O2             g tpis  *C4            
+  g 7/01  C4H2,butadiyne   g 8/00  C4H4,1,3-cyclo-  n10/92  C4H6,butadiene 
+  n10/93  C4H6,1butyne     n10/93  C4H6,2butyne     g 8/00  C4H6,cyclo-    
+  n 4/88  C4H8,1-butene    n 4/88  C4H8,cis2-buten  n 4/88  C4H8,tr2-butene
+  n 4/88  C4H8,isobutene   g 8/00  C4H8,cyclo-      g10/00  (CH3COOH)2     
+  n10/84  C4H9,n-butyl     n10/84  C4H9,i-butyl     g 1/93  C4H9,s-butyl   
+  g 1/93  C4H9,t-butyl     g12/00  C4H10,n-butane   g 8/00  C4H10,isobutane
+  g 6/01  C4N2             g 8/00  *C5              g 5/90  C5H6,1,3cyclo- 
+  g 1/93  C5H8,cyclo-      n 4/87  C5H10,1-pentene  g 2/01  C5H10,cyclo-   
+  n10/84  C5H11,pentyl     g 1/93  C5H11,t-pentyl   n10/85  C5H12,n-pentane
+  n10/85  C5H12,i-pentane  n10/85  CH3C(CH3)2CH3    g 2/93  C6H2           
+  g11/00  C6H5,phenyl      g 8/00  C6H5O,phenoxy    g 8/00  C6H6           
+  g 8/00  C6H5OH,phenol    g 1/93  C6H10,cyclo-     n 4/87  C6H12,1-hexene 
+  g 6/90  C6H12,cyclo-     n10/83  C6H13,n-hexyl    g 6/01  C6H14,n-hexane 
+  g 7/01  C7H7,benzyl      g 1/93  C7H8             g12/00  C7H8O,cresol-mx
+  n 4/87  C7H14,1-heptene  n10/83  C7H15,n-heptyl   n10/85  C7H16,n-heptane
+  n10/85  C7H16,2-methylh  n 4/89  C8H8,styrene     n10/86  C8H10,ethylbenz
+  n 4/87  C8H16,1-octene   n10/83  C8H17,n-octyl    n 4/85  C8H18,n-octane 
+  n 4/85  C8H18,isooctane  n10/83  C9H19,n-nonyl    g 3/01  C10H8,naphthale
+  n10/83  C10H21,n-decyl   g 8/00  C12H9,o-bipheny  g 8/00  C12H10,biphenyl
+  g 6/97  *H               g 6/01  HCN              g 1/01  HCO            
+  tpis89  HCCN             g 6/01  HCCO             g 6/01  HNC            
+  g 7/00  HNCO             g10/01  HNO              tpis89  HNO2           
+  g 5/99  HNO3             g 4/02  HO2              tpis78  *H2            
+  g 5/01  HCHO,formaldehy  g 6/01  HCOOH            g 8/89  H2O            
+  g 6/99  H2O2             g 6/01  (HCOOH)2         g 5/97  *N             
+  g 6/01  NCO              g 4/99  *NH              g 3/01  NH2            
+  tpis89  NH3              tpis89  NH2OH            tpis89  *NO            
+  g 4/99  NO2              j12/64  NO3              tpis78  *N2            
+  g 6/01  NCN              g 5/99  N2H2             tpis89  NH2NO2         
+  g 4/99  N2H4             g 4/99  N2O              g 4/99  N2O3           
+  tpis89  N2O4             g 4/99  N2O5             tpis89  N3             
+  g 4/99  N3H              g 5/97  *O               g 4/02  *OH            
+  tpis89  *O2              g 8/01  O3               n 4/83  C(gr)          
+  n 4/83  C(gr)            n 4/83  C(gr)            g11/99  H2O(cr)        
+  g 8/01  H2O(L)           g 8/01  H2O(L)         
+
+ O/F =   0.000000
+
+                       EFFECTIVE FUEL     EFFECTIVE OXIDANT        MIXTURE
+ ENTHALPY                  h(2)/R              h(1)/R               h0/R
+ (KG-MOL)(K)/KG        0.20246358E+02      0.00000000E+00      0.20246358E+02
+
+ KG-FORM.WT./KG             bi(2)               bi(1)               b0i
+  *C                   0.20930944E-01      0.00000000E+00      0.20930944E-01
+  *H                   0.30716854E-01      0.00000000E+00      0.30716854E-01
+  *N                   0.10580053E-01      0.00000000E+00      0.10580053E-01
+  *O                   0.35592106E-01      0.00000000E+00      0.35592106E-01
+
+ POINT ITN      T            C           H           N           O 
+
+   1   21    3536.917     -13.800      -9.676     -13.432     -16.418
+
+ Pinf/Pt = 1.748885
+   2    4    3301.960     -13.926      -9.823     -13.573     -16.858
+
+ Pinf/Pt = 1.751784
+   2    2    3301.269     -13.927      -9.824     -13.573     -16.860
+
+   3    5    1753.288     -11.888     -10.536     -14.355     -24.109
+
+   3    2    1746.312     -11.861     -10.539     -14.359     -24.175
+
+
+
+
+
+
+              THEORETICAL ROCKET PERFORMANCE ASSUMING EQUILIBRIUM
+
+           COMPOSITION DURING EXPANSION FROM INFINITE AREA COMBUSTOR
+
+ Pin =  1015.3 PSIA
+ CASE = comp3_NC_NG_10G
+
+             REACTANT                    WT FRACTION      ENERGY      TEMP
+                                          (SEE NOTE)     KJ/KG-MOL      K  
+ NAME        NC                           0.7000000   -767075.230    298.150
+ NAME        NG                           0.1500000   -380057.824    298.150
+ NAME        GAP                          0.1000000    441632.078    298.150
+ NAME        RDX                          0.0500000     83800.000    298.150
+
+ O/F=    0.00000  %FUEL=  0.000000  R,EQ.RATIO= 1.607669  PHI,EQ.RATIO= 0.000000
+
+                 CHAMBER   THROAT     EXIT
+ Pinf/P            1.0000   1.7518   82.391
+ P, BAR            70.000   39.959  0.84961
+ T, K             3536.92  3301.27  1746.31
+ RHO, KG/CU M    5.5408 0 3.4239 0 1.4072-1
+ H, KJ/KG          168.34  -512.69 -3863.26
+ U, KJ/KG        -1095.01 -1679.78 -4467.01
+ G, KJ/KG        -38598.1 -36696.3 -23003.7
+ S, KJ/(KG)(K)    10.9605  10.9605  10.9605
+
+ M, (1/n)          23.278   23.519   24.049
+ (dLV/dLP)t      -1.01759 -1.01205 -1.00003
+ (dLV/dLT)p        1.3116   1.2282   1.0008
+ Cp, KJ/(KG)(K)    3.8975   3.4355   1.8028
+ GAMMAs            1.1629   1.1671   1.2377
+ SON VEL,M/SEC     1212.1   1167.1    864.5
+ MACH NUMBER        0.000    1.000    3.285
+
+ PERFORMANCE PARAMETERS
+
+ Ae/At                      1.0000   10.000
+ CSTAR, M/SEC               1751.8   1751.8
+ CF                         0.6662   1.6210
+ Ivac, M/SEC                2167.1   3052.2
+ Isp, M/SEC                 1167.1   2839.6
+
+
+ MOLE FRACTIONS
+
+ *CO              0.39771  0.39615  0.36449
+ *CO2             0.08945  0.09609  0.13888
+ COOH             0.00001  0.00001  0.00000
+ *H               0.02610  0.01985  0.00010
+ HCO              0.00003  0.00002  0.00000
+ HNO              0.00001  0.00000  0.00000
+ HO2              0.00001  0.00001  0.00000
+ *H2              0.11554  0.11692  0.15561
+ H2O              0.21656  0.22589  0.21370
+ *N               0.00001  0.00000  0.00000
+ *NH              0.00001  0.00000  0.00000
+ NH2              0.00001  0.00000  0.00000
+ *NO              0.00330  0.00198  0.00000
+ *N2              0.12147  0.12342  0.12722
+ *O               0.00300  0.00157  0.00000
+ *OH              0.02459  0.01689  0.00001
+ *O2              0.00216  0.00118  0.00000
+
+  * THERMODYNAMIC PROPERTIES FITTED TO 20000.K
+
+    PRODUCTS WHICH WERE CONSIDERED BUT WHOSE MOLE FRACTIONS
+    WERE LESS THAN 5.000000E-06 FOR ALL ASSIGNED CONDITIONS
+
+ *C              *CH             CH2             CH3             CH2OH          
+ CH3O            CH4             CH3OH           CH3OOH          *CN            
+ CNN             *C2             C2H             C2H2,acetylene  C2H2,vinylidene
+ CH2CO,ketene    O(CH)2O         HO(CO)2OH       C2H3,vinyl      CH3CN          
+ CH3CO,acetyl    C2H4            C2H4O,ethylen-o CH3CHO,ethanal  CH3COOH        
+ OHCH2COOH       C2H5            C2H6            CH3N2CH3        C2H5OH         
+ CH3OCH3         CH3O2CH3        CCN             CNC             OCCN           
+ C2N2            C2O             *C3             C3H3,1-propynl  C3H3,2-propynl 
+ C3H4,allene     C3H4,propyne    C3H4,cyclo-     C3H5,allyl      C3H6,propylene 
+ C3H6,cyclo-     C3H6O,propylox  C3H6O,acetone   C3H6O,propanal  C3H7,n-propyl  
+ C3H7,i-propyl   C3H8            C3H8O,1propanol C3H8O,2propanol CNCOCN         
+ C3O2            *C4             C4H2,butadiyne  C4H4,1,3-cyclo- C4H6,butadiene 
+ C4H6,1butyne    C4H6,2butyne    C4H6,cyclo-     C4H8,1-butene   C4H8,cis2-buten
+ C4H8,tr2-butene C4H8,isobutene  C4H8,cyclo-     (CH3COOH)2      C4H9,n-butyl   
+ C4H9,i-butyl    C4H9,s-butyl    C4H9,t-butyl    C4H10,n-butane  C4H10,isobutane
+ C4N2            *C5             C5H6,1,3cyclo-  C5H8,cyclo-     C5H10,1-pentene
+ C5H10,cyclo-    C5H11,pentyl    C5H11,t-pentyl  C5H12,n-pentane C5H12,i-pentane
+ CH3C(CH3)2CH3   C6H2            C6H5,phenyl     C6H5O,phenoxy   C6H6           
+ C6H5OH,phenol   C6H10,cyclo-    C6H12,1-hexene  C6H12,cyclo-    C6H13,n-hexyl  
+ C6H14,n-hexane  C7H7,benzyl     C7H8            C7H8O,cresol-mx C7H14,1-heptene
+ C7H15,n-heptyl  C7H16,n-heptane C7H16,2-methylh C8H8,styrene    C8H10,ethylbenz
+ C8H16,1-octene  C8H17,n-octyl   C8H18,n-octane  C8H18,isooctane C9H19,n-nonyl  
+ C10H8,naphthale C10H21,n-decyl  C12H9,o-bipheny C12H10,biphenyl HCN            
+ HCCN            HCCO            HNC             HNCO            HNO2           
+ HNO3            HCHO,formaldehy HCOOH           H2O2            (HCOOH)2       
+ NCO             NH3             NH2OH           NO2             NO3            
+ NCN             N2H2            NH2NO2          N2H4            N2O            
+ N2O3            N2O4            N2O5            N3              N3H            
+ O3              C(gr)           H2O(cr)         H2O(L)         
+
+ NOTE. WEIGHT FRACTION OF FUEL IN TOTAL FUELS AND OF OXIDANT IN TOTAL OXIDANTS
+
+
+
+
+
+           THEORETICAL ROCKET PERFORMANCE ASSUMING FROZEN COMPOSITION
+                                 AFTER POINT 2
+
+ Pin =  1015.3 PSIA
+ CASE = comp3_NC_NG_10G
+
+             REACTANT                    WT FRACTION      ENERGY      TEMP
+                                          (SEE NOTE)     KJ/KG-MOL      K  
+ NAME        NC                           0.7000000   -767075.230    298.150
+ NAME        NG                           0.1500000   -380057.824    298.150
+ NAME        GAP                          0.1000000    441632.078    298.150
+ NAME        RDX                          0.0500000     83800.000    298.150
+
+ O/F=    0.00000  %FUEL=  0.000000  R,EQ.RATIO= 1.607669  PHI,EQ.RATIO= 0.000000
+
+                 CHAMBER   THROAT     EXIT
+ Pinf/P            1.0000   1.7518   91.898
+ P, BAR            70.000   39.959  0.76172
+ T, K             3536.92  3301.27  1507.28
+ RHO, KG/CU M    5.5408 0 3.4239 0 1.4295-1
+ H, KJ/KG          168.34  -512.69 -3738.66
+ U, KJ/KG        -1095.01 -1679.78 -4271.53
+ G, KJ/KG        -38598.1 -36696.3 -20259.3
+ S, KJ/(KG)(K)    10.9605  10.9605  10.9605
+
+ M, (1/n)          23.278   23.519   23.519
+ Cp, KJ/(KG)(K)    3.8975   3.4355   1.6787
+ GAMMAs            1.1629   1.1671   1.2668
+ SON VEL,M/SEC     1212.1   1167.1    821.6
+ MACH NUMBER        0.000    1.000    3.402
+
+ PERFORMANCE PARAMETERS
+
+ Ae/At                      1.0000   10.000
+ CSTAR, M/SEC               1751.8   1751.8
+ CF                         0.6662   1.5957
+ Ivac, M/SEC                2167.1   2986.0
+ Isp, M/SEC                 1167.1   2795.4
+
+ MOLE FRACTIONS
+
+ *CO             0.39615   *CO2            0.09609   COOH            0.00001
+ *H              0.01985   HCO             0.00002   HO2             0.00001
+ *H2             0.11692   H2O             0.22589   *NO             0.00198
+ *N2             0.12342   *O              0.00157   *OH             0.01689
+ *O2             0.00118
+
+  * THERMODYNAMIC PROPERTIES FITTED TO 20000.K
+
+    PRODUCTS WHICH WERE CONSIDERED BUT WHOSE MOLE FRACTIONS
+    WERE LESS THAN 5.000000E-06 FOR ALL ASSIGNED CONDITIONS
+
+ *C              *CH             CH2             CH3             CH2OH          
+ CH3O            CH4             CH3OH           CH3OOH          *CN            
+ CNN             *C2             C2H             C2H2,acetylene  C2H2,vinylidene
+ CH2CO,ketene    O(CH)2O         HO(CO)2OH       C2H3,vinyl      CH3CN          
+ CH3CO,acetyl    C2H4            C2H4O,ethylen-o CH3CHO,ethanal  CH3COOH        
+ OHCH2COOH       C2H5            C2H6            CH3N2CH3        C2H5OH         
+ CH3OCH3         CH3O2CH3        CCN             CNC             OCCN           
+ C2N2            C2O             *C3             C3H3,1-propynl  C3H3,2-propynl 
+ C3H4,allene     C3H4,propyne    C3H4,cyclo-     C3H5,allyl      C3H6,propylene 
+ C3H6,cyclo-     C3H6O,propylox  C3H6O,acetone   C3H6O,propanal  C3H7,n-propyl  
+ C3H7,i-propyl   C3H8            C3H8O,1propanol C3H8O,2propanol CNCOCN         
+ C3O2            *C4             C4H2,butadiyne  C4H4,1,3-cyclo- C4H6,butadiene 
+ C4H6,1butyne    C4H6,2butyne    C4H6,cyclo-     C4H8,1-butene   C4H8,cis2-buten
+ C4H8,tr2-butene C4H8,isobutene  C4H8,cyclo-     (CH3COOH)2      C4H9,n-butyl   
+ C4H9,i-butyl    C4H9,s-butyl    C4H9,t-butyl    C4H10,n-butane  C4H10,isobutane
+ C4N2            *C5             C5H6,1,3cyclo-  C5H8,cyclo-     C5H10,1-pentene
+ C5H10,cyclo-    C5H11,pentyl    C5H11,t-pentyl  C5H12,n-pentane C5H12,i-pentane
+ CH3C(CH3)2CH3   C6H2            C6H5,phenyl     C6H5O,phenoxy   C6H6           
+ C6H5OH,phenol   C6H10,cyclo-    C6H12,1-hexene  C6H12,cyclo-    C6H13,n-hexyl  
+ C6H14,n-hexane  C7H7,benzyl     C7H8            C7H8O,cresol-mx C7H14,1-heptene
+ C7H15,n-heptyl  C7H16,n-heptane C7H16,2-methylh C8H8,styrene    C8H10,ethylbenz
+ C8H16,1-octene  C8H17,n-octyl   C8H18,n-octane  C8H18,isooctane C9H19,n-nonyl  
+ C10H8,naphthale C10H21,n-decyl  C12H9,o-bipheny C12H10,biphenyl HCN            
+ HCCN            HCCO            HNC             HNCO            HNO2           
+ HNO3            HCHO,formaldehy HCOOH           H2O2            (HCOOH)2       
+ NCO             NH3             NH2OH           NO2             NO3            
+ NCN             N2H2            NH2NO2          N2H4            N2O            
+ N2O3            N2O4            N2O5            N3              N3H            
+ O3              C(gr)           H2O(cr)         H2O(L)         
+
+ NOTE. WEIGHT FRACTION OF FUEL IN TOTAL FUELS AND OF OXIDANT IN TOTAL OXIDANTS
+
+
+
